@@ -1,19 +1,17 @@
 {
-  "versionCode": 3,
-  "versionName": "1.2.0",
+  "versionCode": 4,
+  "versionName": "1.2.1",
   "releasedAt": "2026-12-24",
   "minSupportedVersionCode": 1,
   "apkSizeBytes": 19994957,
-  "downloadUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/download/v1.2.0/phoenix-snow-v1.2.0.apk",
+  "downloadUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/download/v1.2.1/phoenix-snow-v1.2.1.apk",
   "releasePageUrl": "https://thomasjeon3-cyber.github.io/phoenix-snow-releases/",
-  "githubReleaseUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/tag/v1.2.0",
-  "sha256": "8714ad3754f2aca76cab5b34aaa714b6d7c159e0cbaa2eff90235b465950d935",
+  "githubReleaseUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/tag/v1.2.1",
+  "sha256": "03650f4b287b28342a0a3fc4b960e206380efb47026b9d66cf20e59d31294275",
   "releaseNotes": [
-    "hls.js 1.5.17 로컬 내장 로드 및 외부 CDN 참조 제거",
-    "WebView 혼합 콘텐츠 차단 및 HTTPS 전용·공식 영상 호스트(streaming.phoenixhnr.co.kr) 제한",
-    "사용자 HLS 주소 직접 입력 UI 제거 및 업데이트 다운로드 경로 본인 릴리스 저장소 고정",
-    "최소 지원 버전 미만 시 닫을 수 없는 필수 업데이트 화면 적용",
-    "비공식 앱 안내·데이터 출처(Open-Meteo 포함) 표기 및 OkHttp 5.5.1 업그레이드"
+    "실시간 현장 CCTV 화면의 불필요한 기술 용어·전환 버튼 정리",
+    "외부 비공식 게시판 연결을 제거하고 휘닉스 파크 공식 현장 스케치 페이지로 단일화",
+    "홈 화면 하단 앱 버전·안내 정보도 기본 숨김(펼치기 카드)으로 정리해 화면을 더욱 간결하게 개선"
   ],
   "liveNotice": null
 }
