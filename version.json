@@ -1,18 +1,19 @@
 {
-  "versionCode": 2,
-  "versionName": "1.1.0",
+  "versionCode": 3,
+  "versionName": "1.2.0",
   "releasedAt": "2026-12-24",
   "minSupportedVersionCode": 1,
-  "apkSizeBytes": 19767331,
-  "downloadUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/download/v1.1.0/phoenix-snow-v1.1.0.apk",
+  "apkSizeBytes": 19994957,
+  "downloadUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/download/v1.2.0/phoenix-snow-v1.2.0.apk",
   "releasePageUrl": "https://thomasjeon3-cyber.github.io/phoenix-snow-releases/",
-  "githubReleaseUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/tag/v1.1.0",
-  "sha256": "b4472249a8652ba5886e54027b83c70c7733ecc4a099f50ebb71eacbccf3c745",
+  "githubReleaseUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/tag/v1.2.0",
+  "sha256": "8714ad3754f2aca76cab5b34aaa714b6d7c159e0cbaa2eff90235b465950d935",
   "releaseNotes": [
-    "홈 화면 공식 API 동기화 상태창을 최하단으로 이동하고 기본 숨김(터치 시 펼치기) 처리",
-    "백그라운드 전환 시 라이브 CCTV 스트림·WebView 및 슬로프 맵 애니메이션 즉시 일시중단",
-    "공유 HTTP 커넥션 풀 통합·백그라운드 소켓 정리 및 자동 갱신 주기 최적화로 배터리 소모 절감",
-    "앱 시작 시 불필요한 CCTV 선행 스크래핑 제거 (CCTV 탭 진입 시 지연 로드)"
+    "hls.js 1.5.17 로컬 내장 로드 및 외부 CDN 참조 제거",
+    "WebView 혼합 콘텐츠 차단 및 HTTPS 전용·공식 영상 호스트(streaming.phoenixhnr.co.kr) 제한",
+    "사용자 HLS 주소 직접 입력 UI 제거 및 업데이트 다운로드 경로 본인 릴리스 저장소 고정",
+    "최소 지원 버전 미만 시 닫을 수 없는 필수 업데이트 화면 적용",
+    "비공식 앱 안내·데이터 출처(Open-Meteo 포함) 표기 및 OkHttp 5.5.1 업그레이드"
   ],
   "liveNotice": null
 }

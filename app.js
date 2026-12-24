@@ -1,19 +1,38 @@
 (() => {
-  const ALLOWED_HOSTS = new Set([
-    'github.com',
-    'objects.githubusercontent.com',
-    'release-assets.githubusercontent.com',
-    window.location.hostname.toLowerCase()
-  ]);
+  const ALLOWED_RELEASE_OWNER = 'thomasjeon3-cyber';
+  const ALLOWED_RELEASE_REPO = 'phoenix-snow-releases';
+  const ALLOWED_DOWNLOAD_PREFIX = `/${ALLOWED_RELEASE_OWNER}/${ALLOWED_RELEASE_REPO}/releases/download/`;
+  const ALLOWED_RELEASE_PAGE_PREFIX = `/${ALLOWED_RELEASE_OWNER}/${ALLOWED_RELEASE_REPO}/releases`;
 
   let currentSha256 = '';
   let currentVersionLabel = '';
 
-  function isTrustedHttpsUrl(rawUrl) {
+  function isTrustedReleaseDownloadUrl(rawUrl) {
     if (typeof rawUrl !== 'string' || !rawUrl.trim()) return false;
     try {
       const parsed = new URL(rawUrl);
-      return parsed.protocol === 'https:' && ALLOWED_HOSTS.has(parsed.hostname.toLowerCase());
+      const pathLower = parsed.pathname.toLowerCase();
+      return (
+        parsed.protocol === 'https:' &&
+        parsed.hostname.toLowerCase() === 'github.com' &&
+        !pathLower.includes('..') &&
+        pathLower.startsWith(ALLOWED_DOWNLOAD_PREFIX) &&
+        pathLower.endsWith('.apk')
+      );
+    } catch {
+      return false;
+    }
+  }
+
+  function isTrustedReleasePageUrl(rawUrl) {
+    if (typeof rawUrl !== 'string' || !rawUrl.trim()) return false;
+    try {
+      const parsed = new URL(rawUrl);
+      const host = parsed.hostname.toLowerCase();
+      const pathLower = parsed.pathname.toLowerCase();
+      if (parsed.protocol !== 'https:' || pathLower.includes('..')) return false;
+      if (host === 'github.com' && pathLower.startsWith(ALLOWED_RELEASE_PAGE_PREFIX)) return true;
+      return host === window.location.hostname.toLowerCase();
     } catch {
       return false;
     }
@@ -95,7 +114,7 @@
         }
       }
 
-      if (isTrustedHttpsUrl(data.downloadUrl)) {
+      if (isTrustedReleaseDownloadUrl(data.downloadUrl)) {
         downloadBtn.href = data.downloadUrl;
         downloadBtn.classList.remove('disabled');
         if (currentVersionLabel) {
@@ -105,9 +124,9 @@
         downloadBtn.textContent = '첫 릴리즈 준비 중…';
       }
 
-      const ghUrl = isTrustedHttpsUrl(data.githubReleaseUrl)
+      const ghUrl = isTrustedReleasePageUrl(data.githubReleaseUrl)
         ? data.githubReleaseUrl
-        : isTrustedHttpsUrl(data.releasePageUrl) && !data.releasePageUrl.startsWith(window.location.origin)
+        : isTrustedReleasePageUrl(data.releasePageUrl) && !data.releasePageUrl.startsWith(window.location.origin)
           ? data.releasePageUrl
           : null;
 
