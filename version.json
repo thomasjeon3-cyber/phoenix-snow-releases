@@ -1,0 +1,18 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "releasedAt": "2026-12-24",
+  "minSupportedVersionCode": 1,
+  "apkSizeBytes": 0,
+  "downloadUrl": "",
+  "releasePageUrl": "",
+  "githubReleaseUrl": "",
+  "sha256": "",
+  "releaseNotes": [
+    "휘닉스 평창 공식 슬로프·리프트 실시간 API 자동 동기화",
+    "애니메이션 실시간 슬로프 맵 (하강/상승 흐름 · 확대 · 상세 카드)",
+    "몽블랑 정상·베이스 고도별 기상 및 7개 공식 HLS 라이브 CCTV",
+    "앱 내 자동 업데이트 알림 및 원격 공지 지원"
+  ],
+  "liveNotice": null
+}
