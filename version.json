@@ -1,17 +1,16 @@
 {
-  "versionCode": 6,
-  "versionName": "1.2.3",
+  "versionCode": 7,
+  "versionName": "1.2.4",
   "releasedAt": "2026-12-28",
   "minSupportedVersionCode": 1,
   "apkSizeBytes": 19994957,
-  "downloadUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/download/v1.2.3/phoenix-snow-v1.2.3.apk",
+  "downloadUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/download/v1.2.4/phoenix-snow-v1.2.4.apk",
   "releasePageUrl": "https://thomasjeon3-cyber.github.io/phoenix-snow-releases/",
-  "githubReleaseUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/tag/v1.2.3",
-  "sha256": "b41398036c179dface3fbd4e74098cbdc2022931983e9770bd700ae18c5615ba",
+  "githubReleaseUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/tag/v1.2.4",
+  "sha256": "7d71eb4a6d5b27cdcd2a7243d489eca07d1172a2bfa8c0fcaf5af16aefa6b026",
   "releaseNotes": [
-    "펭귄 CCTV(bc_01) 무한 연결중 현상 수정 (내장 플레이어 내부 미디어 스트림 허용)",
-    "호크/스패로우(yh_02_02) 정상 재생 복구 (초기 버퍼링 대기 시간 여유 확보)",
-    "실시간 영상 재생 시작 감지 안정화"
+    "펭귄 CCTV(bc_01) 안드로이드 기기 호환성 보정(비표준 고레벨 영상 헤더 실시간 정규화)",
+    "내장 플레이어 자동 재생 안정화 및 응답 지연 시 오류 안내 보강"
   ],
   "liveNotice": null
 }
