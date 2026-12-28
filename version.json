@@ -1,17 +1,15 @@
 {
-  "versionCode": 8,
-  "versionName": "1.2.5",
+  "versionCode": 9,
+  "versionName": "1.2.6",
   "releasedAt": "2026-12-28",
   "minSupportedVersionCode": 1,
-  "apkSizeBytes": 22283962,
-  "downloadUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/download/v1.2.5/phoenix-snow-v1.2.5.apk",
+  "apkSizeBytes": 22283966,
+  "downloadUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/download/v1.2.6/phoenix-snow-v1.2.6.apk",
   "releasePageUrl": "https://thomasjeon3-cyber.github.io/phoenix-snow-releases/",
-  "githubReleaseUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/tag/v1.2.5",
-  "sha256": "baa898ec01b061e2404c2c94094573b6415e997a809f16f08458f739cc94b684",
+  "githubReleaseUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/tag/v1.2.6",
+  "sha256": "a9157c026c26ceffd35a1ded7d32a02b8a54e053c5db9f40b2cd1b8af1c343ef",
   "releaseNotes": [
-    "실시간 CCTV 엔진을 네이티브 Media3 ExoPlayer(1.11.2)로 업그레이드해 펭귄(bc_01) 타임아웃 해결",
-    "펭귄·호크/스패로우 등 지연된 영상 패킷 헤더(PAT/PMT) 선두 보정으로 전 채널 초기 연결 속도 대폭 개선",
-    "기기별 하드웨어 디코더 호환성 보정 및 소프트웨어 디코더 자동 폴백 적용"
+    "현장 CCTV 채널 전환 시 베이스·몽블랑·스노우빌리지 채널이 무한 로딩되던 ExoPlayer 생명주기 경합 오류 수정 및 채널 전환 속도 개선"
   ],
   "liveNotice": null
 }
