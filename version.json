@@ -1,16 +1,17 @@
 {
-  "versionCode": 7,
-  "versionName": "1.2.4",
+  "versionCode": 8,
+  "versionName": "1.2.5",
   "releasedAt": "2026-12-28",
   "minSupportedVersionCode": 1,
-  "apkSizeBytes": 19994957,
-  "downloadUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/download/v1.2.4/phoenix-snow-v1.2.4.apk",
+  "apkSizeBytes": 22283962,
+  "downloadUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/download/v1.2.5/phoenix-snow-v1.2.5.apk",
   "releasePageUrl": "https://thomasjeon3-cyber.github.io/phoenix-snow-releases/",
-  "githubReleaseUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/tag/v1.2.4",
-  "sha256": "7d71eb4a6d5b27cdcd2a7243d489eca07d1172a2bfa8c0fcaf5af16aefa6b026",
+  "githubReleaseUrl": "https://github.com/thomasjeon3-cyber/phoenix-snow-releases/releases/tag/v1.2.5",
+  "sha256": "baa898ec01b061e2404c2c94094573b6415e997a809f16f08458f739cc94b684",
   "releaseNotes": [
-    "펭귄 CCTV(bc_01) 안드로이드 기기 호환성 보정(비표준 고레벨 영상 헤더 실시간 정규화)",
-    "내장 플레이어 자동 재생 안정화 및 응답 지연 시 오류 안내 보강"
+    "실시간 CCTV 엔진을 네이티브 Media3 ExoPlayer(1.11.2)로 업그레이드해 펭귄(bc_01) 타임아웃 해결",
+    "펭귄·호크/스패로우 등 지연된 영상 패킷 헤더(PAT/PMT) 선두 보정으로 전 채널 초기 연결 속도 대폭 개선",
+    "기기별 하드웨어 디코더 호환성 보정 및 소프트웨어 디코더 자동 폴백 적용"
   ],
   "liveNotice": null
 }
